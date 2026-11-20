@@ -37,14 +37,19 @@ in {
 
       profiles.web = {
         bundles = [
-          pkgs.dsh.bundles.notification
           pkgs.dsh.bundles.web-ui
         ];
         mode = "mutable";
       };
 
-      # defaultProfile = "nix-tui";
-      defaultProfile = config.programs.dsh.profiles.web.materializedName;
+      profiles.tui = {
+        bundles = [
+          pkgs.dsh.bundles.tui
+        ];
+      };
+
+      defaultProfile = config.programs.dsh.profiles.tui.materializedName;
+      # defaultProfile = config.programs.dsh.profiles.web.materializedName;
     };
   });
 }
