@@ -23,8 +23,11 @@ radius = 0
 shadow = false
 start = ["launcher", "workspaces"]
 
+# dead zone 没有 widget 上下文，taskbar-cycle 会报错；按 NIRI_SOCKET 区分合成器：
+# niri 循环聚焦列（首尾相接），Hyprland 循环窗口
 [bar.default.dead_zone.actions]
-scroll_down = "taskbar-cycle next"
+scroll_down = 'exec if [ -n "$NIRI_SOCKET" ]; then niri msg action focus-column-right-or-first; else hyprctl dispatch "hl.dsp.window.cycle_next()"; fi'
+scroll_up = 'exec if [ -n "$NIRI_SOCKET" ]; then niri msg action focus-column-left-or-last; else hyprctl dispatch "hl.dsp.window.cycle_next({ next = false })"; fi'
 
 [control_center]
 sidebar = "full"
