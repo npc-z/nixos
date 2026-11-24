@@ -48,6 +48,9 @@ hl.config({
 
     cursor = {
         hide_on_key_press = true,
+
+        -- 键盘切换窗口时不要把光标吸到窗口中心
+        no_warps = true,
     },
 })
 
