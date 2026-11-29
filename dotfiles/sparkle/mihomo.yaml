@@ -67,7 +67,7 @@ dns:
     - https://dns.alidns.com/dns-query
   direct-nameserver: []
   nameserver-policy:
-    "geosite:cn":
+    geosite:cn:
       - https://doh.pub/dns-query
       - https://dns.alidns.com/dns-query
   proxy-server-nameserver-policy: {}
