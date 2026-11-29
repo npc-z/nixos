@@ -15,6 +15,8 @@
       "https://plainly-npc-z.cachix.org"
       # Voice input for Fcitx5
       "https://fcitx5-vinput.cachix.org"
+      #
+      "http://nixpkgs-update-cache.nixos.org"
     ];
     extra-trusted-public-keys = [
       # llm-agents
@@ -27,6 +29,7 @@
       "plainly-npc-z.cachix.org-1:F7TqG/U7AJfUZ8McMct3VHbxchqKZSF/oSop0pv9/SE="
       # Voice input for Fcitx5
       "fcitx5-vinput.cachix.org-1:XpX3AA6+dDIX4qJhb1QM7sbTwX6/qSlGvW8Z5NK6XdU="
+      "nixpkgs-update-cache.nix-community.org-1:U8d6wiQecHUPJFSqHN9GSSmNkmdiFW7GW7WNAnHW0SM="
     ];
   };
 
