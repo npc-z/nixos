@@ -20,6 +20,12 @@
     profiles.default = {
       settings = {
         "browser.urlbar.trimURLs" = false; # 地址栏默认显示 http / https 前缀
+        # 地址栏下拉面板的最大结果数量，默认为 10
+        "browser.urlbar.maxRichResults" = 100;
+        # New Tab 页面 Top Sites 的行数，默认最大为 4，目前够用
+        # "browser.newtabpage.activity-stream.topSitesRows" = 4;
+        "zen.urlbar.show-pinned" = true; # 地址栏优先显示自己 Pin 的网站
+        "zen.urlbar.show-protections-icon" = true; # 地址栏显示保护图标
         "zen.workspaces.continue-where-left-off" = true;
         "zen.workspaces.natural-scroll" = true;
         # "zen.view.compact.hide-tabbar" = false;
