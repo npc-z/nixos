@@ -19,7 +19,7 @@ in {
     };
 
     environment.systemPackages = [
-      pkgs.nvtopPackages.amd
+      pkgs.nvtop
     ];
 
     # enables  OpenCL support

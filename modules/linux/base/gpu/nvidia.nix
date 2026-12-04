@@ -69,7 +69,7 @@ in {
         })
       ];
       systemPackages = with pkgs; [
-        nvtopPackages.nvidia
+        nvtop
 
         # mesa
         mesa

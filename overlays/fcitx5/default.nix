@@ -17,7 +17,7 @@
     final.runCommand "wanxiang-grammar-model" {
       src = final.fetchurl {
         url = "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram";
-        sha256 = "sha256-Qy/Vznl9s2wInY91DUs2OIfzDSJjyafSjH4uyEfo1KY=";
+        sha256 = "sha256-6d3VAbfVNrxeoTRvj5AK5JpxmgW+NJ4KF8sn5xcUPKU=";
       };
     } ''
       mkdir -p $out/share/rime-data
