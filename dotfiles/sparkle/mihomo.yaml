@@ -105,8 +105,8 @@ sniffer:
 profile:
   store-selected: true
   store-fake-ip: true
-geo-auto-update: false
-geo-update-interval: 24
+geo-auto-update: true
+geo-update-interval: 2
 geodata-mode: false
 geox-url:
   geoip: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip-lite.dat
